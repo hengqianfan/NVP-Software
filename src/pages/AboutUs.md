@@ -1,0 +1,4 @@
+---
+sidebar: false
+aside: left
+---

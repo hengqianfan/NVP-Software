@@ -1,0 +1,1 @@
+import{_ as e,c as t,o as a}from"./chunks/framework.Ck3L_38O.js";const m=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"pages/AboutUs.md","filePath":"pages/AboutUs.md"}'),s={name:"pages/AboutUs.md"};function o(r,c,n,p,_,d){return a(),t("div")}const f=e(s,[["render",o]]);export{m as __pageData,f as default};
